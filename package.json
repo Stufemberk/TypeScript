@@ -1,0 +1,23 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "main": "bases.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+  "dev": "tsc -w",
+  "start": "node dist/bases.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stufemberk/TypeScript.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "types": "./bases.d.ts",
+  "bugs": {
+    "url": "https://github.com/Stufemberk/TypeScript/issues"
+  },
+  "homepage": "https://github.com/Stufemberk/TypeScript#readme",
+  "description": ""
+}
